@@ -1,7 +1,7 @@
 ---
-date: 2025-08-19T12:00:00+02:00
+date: 2026-12-09T12:00:00+02:00
 draft : false
-title : "Speeluren seizoen 2024-2025 voor volwassen"
+title : "Speeluren voor volwassen (competitie en recreanten)"
 slug : 'speeluren'
 ---
 
