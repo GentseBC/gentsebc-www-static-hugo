@@ -10,12 +10,12 @@ jobs:
     concurrency:
       group: ${{ github.workflow }}-${{ github.ref }}    
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           token: ${{ secrets.GH_TOKEN_THOMAS }}
-      - uses: actions/setup-node@v6
+      - uses: actions/setup-node@v7
         with:
-          node-version: 16
+          node-version: 24
       - run: npm install dayjs       
       - uses: actions/github-script@v9
         id: short-term-calendar
